@@ -8726,9 +8726,12 @@
         "print_styles": true,
         "third_party_scripts": false,
         "external_linter_run": false,
-        "human_editorial_pass": true
+        "human_editorial_pass": true,
+        "capital_flows_portfolio_lens": true,
+        "explicit_no_material_development_statements": true,
+        "more_signal_impact_notes": true
       },
-      "notes": "Canonical edition published after reading the restored 423-story registry and checking all 52 archive HTML paths linked by the archive index. Two material follow-ups are explicitly linked to prior events. No archive HTML was overwritten; the root homepage and archive index now point to this canonical issue. Netlify deployment was not claimed or independently checked."
+      "notes": "Canonical edition published after reading the restored 423-story registry and checking all 52 archive HTML paths linked by the archive index. Two material follow-ups are explicitly linked to prior events. No archive HTML was overwritten; the root homepage and archive index now point to this canonical issue. Netlify deployment was not claimed or independently checked. Editorial completion pass added the recurring capital-flows/portfolio lens, explicit no-material-development statements for beats without a new item, one-line impact notes for More Signals, and synchronized the archive index to the VANTAGE charcoal–burgundy palette."
     }
   ],
   "stories": [
