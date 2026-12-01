@@ -8563,7 +8563,7 @@
         "nist.gov",
         "tianocore.org"
       ],
-      "source_domains_opened_and_inspected": 25,
+      "source_domains_opened_and_inspected": 24,
       "opened_domains": [
         "darioamodei.com",
         "apnews.com",
@@ -8588,13 +8588,12 @@
         "nist.gov",
         "timesofisrael.com",
         "coindesk.com",
-        "techcrunch.com",
-        "calcalistech.com"
+        "techcrunch.com"
       ],
       "source_domains_materially_read": 22,
       "source_domains_partial_or_limited": 3,
       "source_domains_blocked": 0,
-      "source_domains_with_date_matched_results": 18,
+      "source_domains_with_date_matched_results": 17,
       "source_domains_with_date_matched_results_list": [
         "reuters.com",
         "apnews.com",
@@ -8612,8 +8611,7 @@
         "developers.openai.com",
         "coindesk.com",
         "techcrunch.com",
-        "timesofisrael.com",
-        "calcalistech.com"
+        "timesofisrael.com"
       ],
       "source_pages_opened": 31,
       "date_matched_source_pages": 23,
@@ -8729,9 +8727,11 @@
         "human_editorial_pass": true,
         "capital_flows_portfolio_lens": true,
         "explicit_no_material_development_statements": true,
-        "more_signal_impact_notes": true
+        "more_signal_impact_notes": true,
+        "regional_global_desk": true,
+        "community_beat_gap_statement": true
       },
-      "notes": "Canonical edition published after reading the restored 423-story registry and checking all 52 archive HTML paths linked by the archive index. Two material follow-ups are explicitly linked to prior events. No archive HTML was overwritten; the root homepage and archive index now point to this canonical issue. Netlify deployment was not claimed or independently checked. Editorial completion pass added the recurring capital-flows/portfolio lens, explicit no-material-development statements for beats without a new item, one-line impact notes for More Signals, and synchronized the archive index to the VANTAGE charcoal–burgundy palette."
+      "notes": "Canonical edition published after reading the restored 423-story registry and checking all 52 archive HTML paths linked by the archive index. Two material follow-ups are explicitly linked to prior events. No archive HTML was overwritten; the root homepage and archive index now point to this canonical issue. Netlify deployment was not claimed or independently checked. Editorial completion pass added the recurring capital-flows/portfolio lens, explicit no-material-development statements for beats without a new item, one-line impact notes for More Signals, and synchronized the archive index to the VANTAGE charcoal–burgundy palette. Final audit correction: community beat now explicitly states no material, date-matched development verified; regional section is labelled India & Asia / Global Regional Desk. Domain audit records 24 opened domains and 17 date-matched domains."
     }
   ],
   "stories": [
