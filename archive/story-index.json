@@ -3,8 +3,8 @@
   "repository": "Jagadeeswarh/signal-ai-news",
   "branch": "main",
   "created_at": "2026-10-29T08:33:00+05:30",
-  "last_updated_at": "2026-12-01T13:38:00+05:30",
-  "bootstrap_status": "Historical bootstrap preserved. For 2026-10-30, the current homepage, archive index, all four dated archive HTML files listed in the index, and the prior persistent registry were inspected before selection. Thirteen new event records were appended after the dated issue was written and verified. Semantic duplicate checking is best-effort and does not cover unlisted or inaccessible files.; 2026-10-31 run: inspected homepage, archive index, all five accessible dated archive HTML files and registry; appended nine new event records after issue and archive-index verification.; 2026-10-31 expanded same-day edition: appended three additional source-checked event records after immutable edition-2 and archive-index verification; first same-day issue remains preserved.; 2026-10-31 expanded edition 3: appended two further OpenAI events after issue and archive-index verification; earlier same-day immutable issues retained. 2026-10-31 expanded edition 4: inspected root homepage, archive index, all eight accessible dated HTML files and existing registry before selection; excluded seven repeat candidates; appended seven new event records and one material follow-up after immutable issue and archive-index verification; earlier same-day editions retained.; 2026-11-03 edition: inspected root homepage, archive index, all nine dated archive HTML files and the 95-record registry before selection; targeted 50 distinct domains in discovery; excluded five historical repeats; appended eight new event records and two material follow-ups after immutable issue and archive-index verification; no archive page inaccessible.; corrected same-day edition 2 created at archive/2026-11-03-edition-2.html without overwriting the original dated issue; registry edition paths updated and root homepage will point to edition 2. 2026-11-06 issue: inspected root homepage, archive index and registry before publication; 18 accessible historical issue pages were previously inventoried and checked; 7 repeat candidates excluded; 15 new story records and 6 material follow-ups appended after immutable issue and archive-index verification. Root homepage update follows registry verification.\n2026-11-07: Historical audit completed against 19 dated archive issue files, root homepage, archive index and registry. Added 16 new event records and four material follow-up entries for the 7 November edition; 11 repeat candidates excluded. No archive issue was unavailable.\n2026-11-07 correction: edition 2 published as archive/2026-11-07-edition-2.html. Original archive/2026-11-07.html remains unchanged. Registry records the corrected edition and correction notes; no story records were added or removed.; 2026-11-12: fetched all 28 prior dated issue files linked from the archive index, including two additional 2026-10-28 variants; none unavailable. Published 20 developments (18 new events, 2 material follow-ups), excluded eight historical repeats and one stale unchanged STT GDC India sale-process candidate. The first 12 Nov HTML is preserved; corrected edition 2 changes only the archive-audit count from 26 to 28. Story records appended once; both edition paths retained.\n2026-11-13 expanded edition 2: inspected the root homepage, archive index, registry and all 31 linked dated archive HTML files; one initial fetch of the 31 October original was retried successfully. Compared new candidates against the persistent registry and older issue headings. Four repeat candidates and three out-of-window candidates were excluded. Added five new event records and one AMD material follow-up record; the AMD parent record now links to archive/2026-11-13-edition-2.html. The original 13 November issue remains unchanged. 68 distinct domains targeted (62 core plus six supplemental), 14 directly opened.; 2026-11-16: inspected root homepage, archive index, registry and all 37 dated archive HTML files. Backfilled the missing 2026-11-10 original edition record and linked its 11 new events plus three material follow-ups to the preserved original path; no prior story record was removed. Current edition: six new verified developments, three Main Desk reports, three More Signals, zero separate Community Radar items; four historical repeats excluded. Sixty distinct domains/platforms targeted; 19 opened, 16 materially read.; 2026-11-16 edition 2: created an immutable correction sibling after checking the FT report's Monday dateline and same-day CNA/Economic Times coverage. Pax Silica date corrected from 15 to 16 November; edition 1 preserved, edition 2 appended, no story added or removed. 2026-11-18 edition 2: inspected current root homepage, archive index and 338-story/43-edition registry; 41 dated archive HTML files accessible, with 40 prior files recorded checked and latest 17 November supplements inspected in this run. Screened nine repeat candidates; excluded all unchanged items including Anthropic IPO terms already covered 11 November. Added five unique developments, three Main Desk and two More Signals; no material follow-ups or community radar items. 60-domain target roster; 10 domains opened/read, 10 date-matched. Append-only; no old records removed. 2026-11-18 edition 3: expanded edition after verification of K2-Horizon's arXiv paper and IFM release page; six unique stories, three Main Desk and three More Signals. Anthropic IPO terms retained as repeat because already covered 11 Nov; no material follow-up. 60-domain target roster, 12 domains opened/read and date-matched. 44 accessible archive HTML files checked; no pages omitted. Append-only.\n2026-11-19 edition 3: inspected root homepage, archive index and 359-story/47-edition registry. Enumerated 45 indexed dated archive paths and found one additional accessible but unindexed same-day file, archive/2026-11-19-edition-2.html; backfilled its edition mapping and archive link without creating duplicate story records or changing the file. Published edition 3 with 17 story cards (7 Main Desk, 10 More Signals), 14 unique new developments and three material follow-ups. Added three new story records: ANYmal simulator audit, PAIR smart-home benchmark and GitHub Copilot MAI Code 2 Flash outage. One cross-beat sweep targeted 89 distinct valid domains; 37 URLs opened across 24 domains, 16 direct date-matched sources across 13 domains. Thirty-eight indexed archive pages were not reopened individually. Append-only; no old records removed. Root homepage update follows issue, archive index and registry verification.\n2026-11-20 canonical daily edition: inspected root homepage, archive index, 362-story/49-edition registry and enumerated 47 dated archive files. Reopened eight recent 17–19 November issues; 39 older dated pages not reopened individually and deduplicated via registry. One cross-beat sweep targeted 90 domains (above requested 50–60), with 28 distinct URLs opened across 17 domains and 20 date-matched source pages across 11 domains. Published 16 story entries (8 Main Desk, 8 More Signals): 13 unique new records and three material follow-ups (Anthropic IPO first-day trading, BIS rule effective/TSMC implementation, Gemini 4 Neon Copilot access). Eleven repeat candidates excluded. No archive backfill required; canonical 20 November file created once. Registry append-only; no prior records removed. Root homepage update follows registry verification.",
+  "last_updated_at": "2026-12-01T14:02:00+05:30",
+  "bootstrap_status": "Historical bootstrap preserved. For 2026-10-30, the current homepage, archive index, all four dated archive HTML files listed in the index, and the prior persistent registry were inspected before selection. Thirteen new event records were appended after the dated issue was written and verified. Semantic duplicate checking is best-effort and does not cover unlisted or inaccessible files.; 2026-10-31 run: inspected homepage, archive index, all five accessible dated archive HTML files and registry; appended nine new event records after issue and archive-index verification.; 2026-10-31 expanded same-day edition: appended three additional source-checked event records after immutable edition-2 and archive-index verification; first same-day issue remains preserved.; 2026-10-31 expanded edition 3: appended two further OpenAI events after issue and archive-index verification; earlier same-day immutable issues retained. 2026-10-31 expanded edition 4: inspected root homepage, archive index, all eight accessible dated HTML files and existing registry before selection; excluded seven repeat candidates; appended seven new event records and one material follow-up after immutable issue and archive-index verification; earlier same-day editions retained.; 2026-11-03 edition: inspected root homepage, archive index, all nine dated archive HTML files and the 95-record registry before selection; targeted 50 distinct domains in discovery; excluded five historical repeats; appended eight new event records and two material follow-ups after immutable issue and archive-index verification; no archive page inaccessible.; corrected same-day edition 2 created at archive/2026-11-03-edition-2.html without overwriting the original dated issue; registry edition paths updated and root homepage will point to edition 2. 2026-11-06 issue: inspected root homepage, archive index and registry before publication; 18 accessible historical issue pages were previously inventoried and checked; 7 repeat candidates excluded; 15 new story records and 6 material follow-ups appended after immutable issue and archive-index verification. Root homepage update follows registry verification.\n2026-11-07: Historical audit completed against 19 dated archive issue files, root homepage, archive index and registry. Added 16 new event records and four material follow-up entries for the 7 November edition; 11 repeat candidates excluded. No archive issue was unavailable.\n2026-11-07 correction: edition 2 published as archive/2026-11-07-edition-2.html. Original archive/2026-11-07.html remains unchanged. Registry records the corrected edition and correction notes; no story records were added or removed.; 2026-11-12: fetched all 28 prior dated issue files linked from the archive index, including two additional 2026-10-28 variants; none unavailable. Published 20 developments (18 new events, 2 material follow-ups), excluded eight historical repeats and one stale unchanged STT GDC India sale-process candidate. The first 12 Nov HTML is preserved; corrected edition 2 changes only the archive-audit count from 26 to 28. Story records appended once; both edition paths retained.\n2026-11-13 expanded edition 2: inspected the root homepage, archive index, registry and all 31 linked dated archive HTML files; one initial fetch of the 31 October original was retried successfully. Compared new candidates against the persistent registry and older issue headings. Four repeat candidates and three out-of-window candidates were excluded. Added five new event records and one AMD material follow-up record; the AMD parent record now links to archive/2026-11-13-edition-2.html. The original 13 November issue remains unchanged. 68 distinct domains targeted (62 core plus six supplemental), 14 directly opened.; 2026-11-16: inspected root homepage, archive index, registry and all 37 dated archive HTML files. Backfilled the missing 2026-11-10 original edition record and linked its 11 new events plus three material follow-ups to the preserved original path; no prior story record was removed. Current edition: six new verified developments, three Main Desk reports, three More Signals, zero separate Community Radar items; four historical repeats excluded. Sixty distinct domains/platforms targeted; 19 opened, 16 materially read.; 2026-11-16 edition 2: created an immutable correction sibling after checking the FT report's Monday dateline and same-day CNA/Economic Times coverage. Pax Silica date corrected from 15 to 16 November; edition 1 preserved, edition 2 appended, no story added or removed. 2026-11-18 edition 2: inspected current root homepage, archive index and 338-story/43-edition registry; 41 dated archive HTML files accessible, with 40 prior files recorded checked and latest 17 November supplements inspected in this run. Screened nine repeat candidates; excluded all unchanged items including Anthropic IPO terms already covered 11 November. Added five unique developments, three Main Desk and two More Signals; no material follow-ups or community radar items. 60-domain target roster; 10 domains opened/read, 10 date-matched. Append-only; no old records removed. 2026-11-18 edition 3: expanded edition after verification of K2-Horizon's arXiv paper and IFM release page; six unique stories, three Main Desk and three More Signals. Anthropic IPO terms retained as repeat because already covered 11 Nov; no material follow-up. 60-domain target roster, 12 domains opened/read and date-matched. 44 accessible archive HTML files checked; no pages omitted. Append-only.\n2026-11-19 edition 3: inspected root homepage, archive index and 359-story/47-edition registry. Enumerated 45 indexed dated archive paths and found one additional accessible but unindexed same-day file, archive/2026-11-19-edition-2.html; backfilled its edition mapping and archive link without creating duplicate story records or changing the file. Published edition 3 with 17 story cards (7 Main Desk, 10 More Signals), 14 unique new developments and three material follow-ups. Added three new story records: ANYmal simulator audit, PAIR smart-home benchmark and GitHub Copilot MAI Code 2 Flash outage. One cross-beat sweep targeted 89 distinct valid domains; 37 URLs opened across 24 domains, 16 direct date-matched sources across 13 domains. Thirty-eight indexed archive pages were not reopened individually. Append-only; no old records removed. Root homepage update follows issue, archive index and registry verification.\n2026-11-20 canonical daily edition: inspected root homepage, archive index, 362-story/49-edition registry and enumerated 47 dated archive files. Reopened eight recent 17–19 November issues; 39 older dated pages not reopened individually and deduplicated via registry. One cross-beat sweep targeted 90 domains (above requested 50–60), with 28 distinct URLs opened across 17 domains and 20 date-matched source pages across 11 domains. Published 16 story entries (8 Main Desk, 8 More Signals): 13 unique new records and three material follow-ups (Anthropic IPO first-day trading, BIS rule effective/TSMC implementation, Gemini 4 Neon Copilot access). Eleven repeat candidates excluded. No archive backfill required; canonical 20 November file created once. Registry append-only; no prior records removed. Root homepage update follows registry verification.; 2026-12-01 canonical daily edition: restored registry was read through its Git blob, 52 archive HTML paths were reopened, 60 domains targeted, 25 opened and inspected, 18 date-matched. Published 14 story cards (8 Main Desk, 6 More Signals), comprising 12 unique new developments and two material follow-ups (lattice cryptanalysis and Nvidia remote-compute/export-control developments). Root homepage and archive index updated; no previous story or issue record removed.",
   "editions": [
     {
       "date": "2026-10-28",
@@ -8408,6 +8408,327 @@
         "external_linter_run": false,
         "human_editorial_pass": true
       }
+    },
+    {
+      "edition_id": "signal-2026-12-01",
+      "date": "2026-12-01",
+      "path": "archive/2026-12-01.html",
+      "title": "SIGNAL. — AI Daily | Tuesday, 1 December 2026",
+      "edition_type": "canonical-daily",
+      "published_at": "2026-12-01T14:02:00+05:30",
+      "research_window_start": "2026-11-29T14:01:56+05:30",
+      "research_window_end": "2026-12-01T14:01:56+05:30",
+      "story_count": 14,
+      "new_story_count": 14,
+      "unique_new_verified_story_count": 12,
+      "main_desk_count": 8,
+      "more_signals_count": 6,
+      "community_radar_count": 0,
+      "follow_up_count": 2,
+      "story_ids": [
+        "event-anthropic-frontier-pacing-14-day-six-week-delay-2026-11-30",
+        "event-anthropic-edk2-firmware-cve-2026-97631-2026-11-30",
+        "event-anthropic-lattice-cryptanalysis-post-quantum-followup-2026-11-30",
+        "event-reuters-ai-cyber-incident-response-surge-2026-11-30",
+        "event-megaspeed-13-3b-nvidia-compute-contracts-followup-2026-12-01",
+        "event-openai-ani-offshore-training-copyright-appeal-2026-11-30",
+        "event-nvidia-israel-ai-factories-200k-gpus-2026-11-30",
+        "event-uk-manchester-compact-ai-safety-g20-2026-11-30",
+        "event-canada-ai-enabled-government-network-intrusion-2026-11-30",
+        "event-fbi-countershift-cyber-campaign-2026-11-30",
+        "event-aws-quick-ai-native-productivity-tools-2026-11-30",
+        "event-apple-siri-ai-news-publisher-partnerships-2026-11-30",
+        "event-grok-build-cursor-rebrand-coding-agents-2026-11-30",
+        "event-openai-api-nov30-dec1-feature-shutdown-schedule-2026-12-01"
+      ],
+      "main_desk_story_ids": [
+        "event-anthropic-frontier-pacing-14-day-six-week-delay-2026-11-30",
+        "event-anthropic-edk2-firmware-cve-2026-97631-2026-11-30",
+        "event-anthropic-lattice-cryptanalysis-post-quantum-followup-2026-11-30",
+        "event-reuters-ai-cyber-incident-response-surge-2026-11-30",
+        "event-megaspeed-13-3b-nvidia-compute-contracts-followup-2026-12-01",
+        "event-openai-ani-offshore-training-copyright-appeal-2026-11-30",
+        "event-nvidia-israel-ai-factories-200k-gpus-2026-11-30",
+        "event-uk-manchester-compact-ai-safety-g20-2026-11-30"
+      ],
+      "more_signals_story_ids": [
+        "event-canada-ai-enabled-government-network-intrusion-2026-11-30",
+        "event-fbi-countershift-cyber-campaign-2026-11-30",
+        "event-aws-quick-ai-native-productivity-tools-2026-11-30",
+        "event-apple-siri-ai-news-publisher-partnerships-2026-11-30",
+        "event-grok-build-cursor-rebrand-coding-agents-2026-11-30",
+        "event-openai-api-nov30-dec1-feature-shutdown-schedule-2026-12-01"
+      ],
+      "community_story_ids": [],
+      "material_followups": [
+        {
+          "story_id": "event-anthropic-lattice-cryptanalysis-post-quantum-followup-2026-11-30",
+          "follow_up_of": "event-ai-driven-mathematics-is-renewing-debate-about-long-term-cryptography-risk",
+          "prior_issue_path": "delivered-attachment:SIGNAL_AI_Daily_2026-10-28.html",
+          "material_change": "Anthropic published a new lattice-cryptanalysis result on 30 November using unreleased Claude models. It lowers long-term confidence in two lattice-based post-quantum standards but has not been extended into a practical attack; Cloudflare's 1 December technical assessment says deployed systems remain safe.",
+          "canonical_urls": [
+            "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+            "https://blog.cloudflare.com/pq-is-still-safe"
+          ]
+        },
+        {
+          "story_id": "event-megaspeed-13-3b-nvidia-compute-contracts-followup-2026-12-01",
+          "follow_up_of": "event-bis-remote-access-ai-compute-rule-2026-11-16",
+          "prior_issue_path": "archive/2026-11-27.html",
+          "material_change": "Reuters published internal records covering 110 approvals and $13.3B in Nvidia hardware-related contracts, including Alibaba's Singapore subsidiary. NVIDIA announced Fleet Intelligence requirements for non-US neocloud providers and said the tool already covers more than 100,000 data-centre GPUs; neither disclosure proves unlawful access or delivery to China.",
+          "canonical_urls": [
+            "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+            "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+            "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+          ]
+        }
+      ],
+      "repeat_candidates_screened": 8,
+      "repeat_candidates_excluded": 8,
+      "repeat_candidates_excluded_ids": [],
+      "repeat_candidates_excluded_labels": [
+        "Mistral Managed Agents public-preview documentation — no date-stamped launch announcement verified in the strict window.",
+        "Qwen real-time voice documentation — latest dated update found was 24 November, outside the 48-hour window.",
+        "AI theorem-proving preprints surfaced in discovery — 27 November publication dates fall outside the strict window.",
+        "DeepMind agent-experiment workflow report — previously covered 27 November; no material new change verified.",
+        "Pine Labs Guide and Marketer Agent — previously covered 27 November; no material update verified.",
+        "NVIDIA Southeast Asia server-shipment pause — retained as historical context; no separate new confirmation found beyond the Megaspeed / compliance follow-up.",
+        "Mistral model-release candidates — public-preview documentation did not establish a new model release or dated change.",
+        "Other broad model-launch and benchmark candidates — no date-matched primary release note or independently corroborated new result found."
+      ],
+      "archive_issue_files_enumerated": 52,
+      "archive_issue_files_checked": 52,
+      "archive_pages_not_checked": [],
+      "archive_backfill_required": false,
+      "source_domains_targeted": 60,
+      "targeted_domains": [
+        "reuters.com",
+        "apnews.com",
+        "ft.com",
+        "bloomberg.com",
+        "cnbc.com",
+        "techcrunch.com",
+        "theverge.com",
+        "arstechnica.com",
+        "wired.com",
+        "axios.com",
+        "technologyreview.com",
+        "venturebeat.com",
+        "openai.com",
+        "anthropic.com",
+        "blog.google",
+        "deepmind.google",
+        "ai.meta.com",
+        "x.ai",
+        "mistral.ai",
+        "deepseek.com",
+        "alibabacloud.com",
+        "aws.amazon.com",
+        "microsoft.com",
+        "developer.nvidia.com",
+        "nvidianews.nvidia.com",
+        "amd.com",
+        "intel.com",
+        "tsmc.com",
+        "semiconductor.samsung.com",
+        "skhynix.com",
+        "datacenterdynamics.com",
+        "theregister.com",
+        "lightreading.com",
+        "capacitymedia.com",
+        "utilitydive.com",
+        "iea.org",
+        "gov.uk",
+        "fbi.gov",
+        "cert-in.org.in",
+        "aisi.gov.uk",
+        "arxiv.org",
+        "nature.com",
+        "science.org",
+        "lawfaremedia.org",
+        "eff.org",
+        "ec.europa.eu",
+        "meity.gov.in",
+        "indiankanoon.org",
+        "indianexpress.com",
+        "moneycontrol.com",
+        "economictimes.indiatimes.com",
+        "livemint.com",
+        "channelnewsasia.com",
+        "scmp.com",
+        "japantimes.co.jp",
+        "koreaherald.com",
+        "canada.ca",
+        "federalregister.gov",
+        "nist.gov",
+        "tianocore.org"
+      ],
+      "source_domains_opened_and_inspected": 25,
+      "opened_domains": [
+        "darioamodei.com",
+        "apnews.com",
+        "anthropic.com",
+        "github.com",
+        "reuters.com",
+        "cloudflare.com",
+        "nvidianews.nvidia.com",
+        "gov.uk",
+        "aisi.gov.uk",
+        "assets.publishing.service.gov.uk",
+        "aboutamazon.com",
+        "images.apple.com",
+        "fbi.gov",
+        "developers.openai.com",
+        "grok.com",
+        "forum.cursor.com",
+        "docs.mistral.ai",
+        "alibabacloud.com",
+        "canada.ca",
+        "federalregister.gov",
+        "nist.gov",
+        "timesofisrael.com",
+        "coindesk.com",
+        "techcrunch.com",
+        "calcalistech.com"
+      ],
+      "source_domains_materially_read": 22,
+      "source_domains_partial_or_limited": 3,
+      "source_domains_blocked": 0,
+      "source_domains_with_date_matched_results": 18,
+      "source_domains_with_date_matched_results_list": [
+        "reuters.com",
+        "apnews.com",
+        "anthropic.com",
+        "cloudflare.com",
+        "gov.uk",
+        "aisi.gov.uk",
+        "nvidianews.nvidia.com",
+        "aboutamazon.com",
+        "images.apple.com",
+        "fbi.gov",
+        "canada.ca",
+        "grok.com",
+        "forum.cursor.com",
+        "developers.openai.com",
+        "coindesk.com",
+        "techcrunch.com",
+        "timesofisrael.com",
+        "calcalistech.com"
+      ],
+      "source_pages_opened": 31,
+      "date_matched_source_pages": 23,
+      "pages_returned_content": 31,
+      "page_url_errors": 0,
+      "no_readable_text_pages": 0,
+      "partial_page_urls": [
+        "https://docs.mistral.ai/studio/agents",
+        "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+        "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m"
+      ],
+      "blocked_page_urls": [],
+      "homepage_updated": true,
+      "homepage_exact_match_verified_at": "2026-12-01T14:02:00+05:30",
+      "netlify_deployment_claimed": false,
+      "source_classes_inspected": [
+        "Primary company disclosures",
+        "Independent reporting",
+        "Government and regulator announcements",
+        "Technical security advisories and merged patches",
+        "Cryptography engineering analysis",
+        "API documentation and lifecycle notices"
+      ],
+      "beat_audit": [
+        {
+          "beat": "Frontier models and benchmarks",
+          "status": "no_new_release_verified",
+          "note": "No new date-matched frontier model launch or benchmark result verified."
+        },
+        {
+          "beat": "Open weights and local inference",
+          "status": "no_material_new_development_verified"
+        },
+        {
+          "beat": "Developer and agent stack",
+          "status": "material_updates",
+          "note": "Grok Build rebrand, AWS Quick agent-native office suite, OpenAI API lifecycle cutovers."
+        },
+        {
+          "beat": "Creator and multimodal",
+          "status": "material_update",
+          "note": "Apple publisher partnership for source-linked Siri AI answers; no new creator-generation model launch verified."
+        },
+        {
+          "beat": "Research, science and robotics",
+          "status": "material_follow_up",
+          "note": "Anthropic lattice cryptanalysis follow-up; no new robotics deployment verified."
+        },
+        {
+          "beat": "Security, safety and reliability",
+          "status": "material_updates",
+          "note": "EDK II firmware vulnerability disclosure, Reuters cyber-response survey, Canada network intrusion and FBI Countershift."
+        },
+        {
+          "beat": "Compute, chips, cloud and energy",
+          "status": "material_updates",
+          "note": "Megaspeed records, NVIDIA Fleet Intelligence compliance programme and Israel AI-factory plan; no new HBM or power-grid commissioning update verified."
+        },
+        {
+          "beat": "Business and capital flows",
+          "status": "material_updates",
+          "note": "$13.3B contract approvals reported by Reuters; distinguish from revenue, hardware delivery and confirmed remote access."
+        },
+        {
+          "beat": "India and Asia",
+          "status": "material_updates",
+          "note": "OpenAI ANI appeal and Singapore-based compute-service arrangements."
+        },
+        {
+          "beat": "Community intelligence",
+          "status": "no_community_only_item_promoted"
+        }
+      ],
+      "community_signal_audit": {
+        "platforms_checked": [
+          "GitHub",
+          "developer forums",
+          "X",
+          "Reddit"
+        ],
+        "items_promoted": 0,
+        "note": "Community material used for discovery and technical cross-checking; no community-only claim met publication threshold."
+      },
+      "registry_snapshot_before": {
+        "story_records": 423,
+        "edition_records": 54,
+        "editions_with_ids": 13,
+        "blob_sha": "c812a36b3f3f7b516d1f18e39c72ee66069f3c0d"
+      },
+      "registry_snapshot_after": {
+        "story_records": 437,
+        "edition_records": 55,
+        "editions_with_ids": 14,
+        "new_story_records": 14,
+        "old_records_removed": 0
+      },
+      "manual_html_validation": {
+        "doctype": true,
+        "required_section_ids": true,
+        "story_cards": 14,
+        "main_desk_cards": 8,
+        "more_signals_cards": 6,
+        "impact_panels": 8,
+        "source_links_present": true,
+        "search_filter": true,
+        "desk_filter": true,
+        "native_speech_controls": true,
+        "share_file_attachment_with_manual_fallback": true,
+        "html_download": true,
+        "print_styles": true,
+        "third_party_scripts": false,
+        "external_linter_run": false,
+        "human_editorial_pass": true
+      },
+      "notes": "Canonical edition published after reading the restored 423-story registry and checking all 52 archive HTML paths linked by the archive index. Two material follow-ups are explicitly linked to prior events. No archive HTML was overwritten; the root homepage and archive index now point to this canonical issue. Netlify deployment was not claimed or independently checked."
     }
   ],
   "stories": [
@@ -9293,7 +9614,19 @@
       "edition_paths": [
         "delivered-attachment:SIGNAL_AI_Daily_2026-10-28.html"
       ],
-      "follow_up_editions": [],
+      "follow_up_editions": [
+        {
+          "date": "2026-12-01",
+          "path": "archive/2026-12-01.html",
+          "label": "FOLLOW-UP / UPDATE",
+          "prior_issue_path": "delivered-attachment:SIGNAL_AI_Daily_2026-10-28.html",
+          "material_change": "Anthropic published a new lattice-cryptanalysis result on 30 November using unreleased Claude models. It lowers long-term confidence in two lattice-based post-quantum standards but has not been extended into a practical attack; Cloudflare's 1 December technical assessment says deployed systems remain safe.",
+          "canonical_urls": [
+            "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+            "https://blog.cloudflare.com/pq-is-still-safe"
+          ]
+        }
+      ],
       "source_metadata": [
         "2026-10-28 delivered standalone issue"
       ],
@@ -17110,6 +17443,18 @@
           "canonical_urls": [
             "https://www.livemint.com/technology/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-11795677620277.html"
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "path": "archive/2026-12-01.html",
+          "label": "FOLLOW-UP / UPDATE",
+          "prior_issue_path": "archive/2026-11-27.html",
+          "material_change": "Reuters published internal records covering 110 approvals and $13.3B in Nvidia hardware-related contracts, including Alibaba's Singapore subsidiary. NVIDIA announced Fleet Intelligence requirements for non-US neocloud providers and said the tool already covers more than 100,000 data-centre GPUs; neither disclosure proves unlawful access or delivery to China.",
+          "canonical_urls": [
+            "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+            "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+            "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+          ]
         }
       ],
       "source_domains": [
@@ -22160,6 +22505,705 @@
       "verification_status": "secondary_report_not_independently_confirmed",
       "repeat_status": "follow-up",
       "status": "reported"
+    },
+    {
+      "story_id": "event-anthropic-frontier-pacing-14-day-six-week-delay-2026-11-30",
+      "normalized_subject": "anthropic adopts 14 day waiting period before applying frontier model to successor capability research and delays next pretraining run six weeks",
+      "normalized_headline": "Anthropic puts a 14-day brake on successor-model research and delays its next training run by six weeks",
+      "entities": [
+        "Anthropic",
+        "Dario Amodei",
+        "Claude",
+        "frontier AI"
+      ],
+      "event_summary": "Anthropic CEO Dario Amodei says the company will wait at least 14 days after training each frontier-advancing model before using it for capabilities research aimed at improving future models. Separately, the company has pushed the next model’s pretraining from November to January — at least six weeks — to strengthen model-weight security and alignment.",
+      "canonical_urls": [
+        "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+        "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "darioamodei.com",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "apnews.com",
+          "source_class": "corroborating_source",
+          "published_date": "2026-11-30",
+          "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "aisi.gov.uk",
+          "source_class": "corroborating_source",
+          "published_date": "2026-11-30",
+          "url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "darioamodei.com",
+        "apnews.com",
+        "aisi.gov.uk"
+      ],
+      "desk": "policy",
+      "evidence_confidence": "High for voluntary commitments and timing; long-term effectiveness has not yet been measured.",
+      "verification_status": "primary_company_essay_and_independent_reporting",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-anthropic-edk2-firmware-cve-2026-97631-2026-11-30",
+      "normalized_subject": "anthropic AI research model finds critical 18 year old EDK II PXE firmware remote code execution CVE-2026-97631",
+      "normalized_headline": "AI-assisted research uncovers an 18-year-old pre-boot vulnerability in widely used server firmware",
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "TianoCore",
+        "EDK II",
+        "CVE-2026-97631",
+        "PXE",
+        "UEFI"
+      ],
+      "event_summary": "Anthropic disclosed CVE-2026-97631, a critical remote-code-execution flaw in the TianoCore EDK II PXE network-boot driver. The bug dates to April 2008, survived years of review and fuzzing, and can be exploited before the operating system and Secure Boot checks begin.",
+      "canonical_urls": [
+        "https://www.anthropic.com/research/server-firmware-vulnerability",
+        "https://github.com/tianocore/edk2/pull/13302",
+        "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "anthropic.com",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "github.com",
+          "source_class": "corroborating_source",
+          "published_date": "2026-11-30",
+          "url": "https://github.com/tianocore/edk2/pull/13302",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "anthropic.com",
+          "source_class": "corroborating_source",
+          "published_date": "2026-11-30",
+          "url": "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "anthropic.com",
+        "github.com"
+      ],
+      "desk": "security",
+      "evidence_confidence": "High for vulnerability mechanics, severity and upstream fix; deployed OEM firmware status varies.",
+      "verification_status": "primary_vendor_disclosure_and_merged_upstream_patch",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-anthropic-lattice-cryptanalysis-post-quantum-followup-2026-11-30",
+      "normalized_subject": "anthropic AI-assisted lattice cryptanalysis lowers long term confidence in ML-KEM and ML-DSA but does not enable practical attack",
+      "normalized_headline": "Anthropic’s new lattice result raises a theoretical post-quantum question — not a practical break",
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "ML-KEM",
+        "ML-DSA",
+        "post-quantum cryptography",
+        "Cloudflare",
+        "Cryptography Incident Review Group"
+      ],
+      "event_summary": "Anthropic says an algorithm developed with unreleased Claude models lowered its long-term confidence in two major lattice-based post-quantum standards. Reuters and Cloudflare stress that the result does not threaten deployed cryptosystems today, and does not amount to breaking RSA, Bitcoin or current TLS.",
+      "canonical_urls": [
+        "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+        "https://blog.cloudflare.com/pq-is-still-safe"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "follow_up_of": "event-ai-driven-mathematics-is-renewing-debate-about-long-term-cryptography-risk",
+      "prior_issue_path": "delivered-attachment:SIGNAL_AI_Daily_2026-10-28.html",
+      "material_change": "Anthropic published a new lattice-cryptanalysis result on 30 November using unreleased Claude models. It lowers long-term confidence in two lattice-based post-quantum standards but has not been extended into a practical attack; Cloudflare's 1 December technical assessment says deployed systems remain safe.",
+      "source_metadata": [
+        {
+          "publisher": "reuters.com",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "blog.cloudflare.com",
+          "source_class": "corroborating_source",
+          "published_date": "2026-11-30",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "reuters.com",
+        "blog.cloudflare.com"
+      ],
+      "desk": "research",
+      "evidence_confidence": "High that the result is theoretical and does not threaten deployed cryptosystems today; future improvements remain uncertain.",
+      "verification_status": "independent_reporting_and_independent_technical_assessment",
+      "repeat_status": "follow-up",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-reuters-ai-cyber-incident-response-surge-2026-11-30",
+      "normalized_subject": "reuters survey 16 cybersecurity response firms reports october AI-assisted breach surge and response capacity crunch",
+      "normalized_headline": "Reuters survey finds cyber-response firms stretched as AI-assisted attacks accelerate",
+      "entities": [
+        "Reuters",
+        "Sygnia",
+        "GuidePoint Security",
+        "Cisco",
+        "Kroll",
+        "LevelBlue",
+        "Booz Allen",
+        "Rapid7",
+        "Sophos",
+        "Huntress"
+      ],
+      "event_summary": "A Reuters survey of 16 cyber incident-response, technology and insurance firms found most reported a sharp increase in breaches during October, with many citing rises of 30% to 100%. Some firms are turning away victims because their response teams cannot absorb the workload.",
+      "canonical_urls": [
+        "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+        "https://www.fbi.gov/investigate/cyber/countershift"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "reuters.com",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "fbi.gov",
+          "source_class": "corroborating_source",
+          "published_date": "2026-11-30",
+          "url": "https://www.fbi.gov/investigate/cyber/countershift",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "reuters.com",
+        "fbi.gov"
+      ],
+      "desk": "security",
+      "evidence_confidence": "High that surveyed firms reported increases; medium on the causal share attributable to AI and global generalisation.",
+      "verification_status": "independent_multi_company_survey_reporting",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-megaspeed-13-3b-nvidia-compute-contracts-followup-2026-12-01",
+      "normalized_subject": "megaspeed internal records reveal 13.3 billion dollars nvidia restricted compute contracts including alibaba apex and nvidia fleet intelligence compliance",
+      "normalized_headline": "Megaspeed records reveal $13.3B in Nvidia-linked compute contracts as Nvidia tightens location checks",
+      "entities": [
+        "Megaspeed",
+        "NVIDIA",
+        "Alibaba",
+        "Apex Enterprise Solutions",
+        "BIS",
+        "Fleet Intelligence",
+        "Singapore",
+        "China"
+      ],
+      "event_summary": "Reuters reviewed internal records covering 110 contract approvals in 2024 and 2025, recording $13.3 billion in contracts for Nvidia hardware subject to US export controls. Some large computing-service arrangements involved Alibaba’s Singapore subsidiary Apex. The records do not identify end-users, prove remote access by Chinese firms, or show hardware reaching China.",
+      "canonical_urls": [
+        "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+        "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+        "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+      ],
+      "original_publication_date": "2026-12-01",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "follow_up_of": "event-bis-remote-access-ai-compute-rule-2026-11-16",
+      "prior_issue_path": "archive/2026-11-27.html",
+      "material_change": "Reuters published internal records covering 110 approvals and $13.3B in Nvidia hardware-related contracts, including Alibaba's Singapore subsidiary. NVIDIA announced Fleet Intelligence requirements for non-US neocloud providers and said the tool already covers more than 100,000 data-centre GPUs; neither disclosure proves unlawful access or delivery to China.",
+      "source_metadata": [
+        {
+          "publisher": "reuters.com",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-12-01",
+          "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "nvidianews.nvidia.com",
+          "source_class": "corroborating_source",
+          "published_date": "2026-12-01",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "bis.gov",
+          "source_class": "corroborating_source",
+          "published_date": "2026-12-01",
+          "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "reuters.com",
+        "nvidianews.nvidia.com",
+        "bis.gov"
+      ],
+      "desk": "compute",
+      "evidence_confidence": "High for Reuters-reviewed records and NVIDIA's announced controls; medium on end-user access because records do not identify users or prove remote access.",
+      "verification_status": "independent_investigation_and_primary_company_compliance_announcement",
+      "repeat_status": "follow-up",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-openai-ani-offshore-training-copyright-appeal-2026-11-30",
+      "normalized_subject": "openai asks delhi high court to overturn indian copyright law territorial reach for offshore AI training in ANI case",
+      "normalized_headline": "OpenAI asks Delhi High Court to limit Indian copyright law’s reach over offshore AI training",
+      "entities": [
+        "OpenAI",
+        "ANI",
+        "Delhi High Court",
+        "India",
+        "copyright law",
+        "ChatGPT"
+      ],
+      "event_summary": "OpenAI has asked the Delhi High Court to overturn part of a July ruling in ANI’s copyright case, arguing that Indian copyright law should not govern model training carried out on servers outside India. The appeal is scheduled to be heard on 5 December.",
+      "canonical_urls": [
+        "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "reuters.com",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "reuters.com"
+      ],
+      "desk": "policy",
+      "evidence_confidence": "High on filing and procedural history; legal outcome unresolved.",
+      "verification_status": "independent_reporting_of_court_filing",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-nvidia-israel-ai-factories-200k-gpus-2026-11-30",
+      "normalized_subject": "nvidia partners plan over 200000 Blackwell and Rubin GPUs in Israeli AI factories through 2030",
+      "normalized_headline": "NVIDIA and partners outline an Israeli AI-factory buildout exceeding 200,000 GPUs by 2030",
+      "entities": [
+        "NVIDIA",
+        "Crusoe",
+        "Highrise AI",
+        "Nebius",
+        "SDS AI",
+        "Israel",
+        "Blackwell",
+        "Rubin"
+      ],
+      "event_summary": "NVIDIA says Crusoe, Highrise AI, Nebius and SDS AI are planning AI factories in Israel with more than 200,000 Blackwell and Rubin GPUs, coming online in phases through 2030. The announcement is a multi-year infrastructure plan, not 200,000 GPUs already installed.",
+      "canonical_urls": [
+        "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "nvidianews.nvidia.com",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "nvidianews.nvidia.com"
+      ],
+      "desk": "compute",
+      "evidence_confidence": "High that the deployment plan was announced; actual commissioning and capacity remain forward-looking.",
+      "verification_status": "primary_company_announcement",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-uk-manchester-compact-ai-safety-g20-2026-11-30",
+      "normalized_subject": "uk prime minister proposes manchester compact human control AI safety G20 2027 and AISI publishes AI R&D automation primer",
+      "normalized_headline": "UK puts human control of AI at the centre of its 2027 G20 agenda",
+      "entities": [
+        "United Kingdom",
+        "Andy Burnham",
+        "AI Security Institute",
+        "G20",
+        "Manchester Compact",
+        "AI R&D automation"
+      ],
+      "event_summary": "Prime Minister Andy Burnham called for a “Manchester Compact” on AI safety during the UK’s 2027 G20 presidency, arguing that humans must retain control over AI systems. He also announced a dedicated AI Cabinet Committee and four proposed international guardrails.",
+      "canonical_urls": [
+        "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+        "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "gov.uk",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "aisi.gov.uk",
+          "source_class": "corroborating_source",
+          "published_date": "2026-11-30",
+          "url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "gov.uk",
+        "aisi.gov.uk"
+      ],
+      "desk": "policy",
+      "evidence_confidence": "High for the proposal and AISI primer; the compact is not a binding agreement.",
+      "verification_status": "primary_government_announcement_and_research_primer",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-canada-ai-enabled-government-network-intrusion-2026-11-30",
+      "normalized_subject": "canada detects unauthorized government network activity apparently using AI enabled tools and may take public websites offline",
+      "normalized_headline": "Canada confirms unauthorized activity on government networks linked to AI-enabled tools",
+      "entities": [
+        "Government of Canada",
+        "Office of the Chief Information Officer",
+        "AI-enabled cyber activity"
+      ],
+      "event_summary": "The Government of Canada says it detected unauthorized activity over recent weeks that appears to involve malicious actors using AI-enabled tools. Some public-facing services may be temporarily taken offline while patches are applied; the government has not disclosed affected departments or the full impact.",
+      "canonical_urls": [
+        "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+        "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "canada.ca",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "reuters.com",
+          "source_class": "corroborating_source",
+          "published_date": "2026-11-30",
+          "url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "canada.ca",
+        "reuters.com"
+      ],
+      "desk": "security",
+      "evidence_confidence": "High for the government's disclosure; actor attribution, affected departments and data impact remain undisclosed.",
+      "verification_status": "primary_government_statement_and_independent_reporting",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-fbi-countershift-cyber-campaign-2026-11-30",
+      "normalized_subject": "FBI launches 90 day Countershift national cyber defense campaign with six threat shifts and defensive actions",
+      "normalized_headline": "FBI launches a 90-day Countershift campaign built around six defensive changes",
+      "entities": [
+        "FBI",
+        "Countershift",
+        "Operation Winter SHIELD",
+        "Brett Leatherman"
+      ],
+      "event_summary": "The FBI says attackers are using automation to break in faster, steal machine identities, poison trusted software updates and impersonate employees or vendors. Its new campaign pairs six shifts with practical defensive actions, including machine-speed response, tighter machine-identity controls and human approval for consequential AI actions.",
+      "canonical_urls": [
+        "https://www.fbi.gov/investigate/cyber/countershift",
+        "https://www.fbi.gov/video-repository/countershift.mp4/view"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "fbi.gov",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://www.fbi.gov/investigate/cyber/countershift",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "fbi.gov",
+          "source_class": "corroborating_source",
+          "published_date": "2026-11-30",
+          "url": "https://www.fbi.gov/video-repository/countershift.mp4/view",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "fbi.gov"
+      ],
+      "desk": "security",
+      "evidence_confidence": "High for campaign scope and recommended actions.",
+      "verification_status": "primary_government_campaign",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-aws-quick-ai-native-productivity-tools-2026-11-30",
+      "normalized_subject": "AWS Quick introduces AI native Docs Sheets Slides and industry agents with HP hybrid AI partnership",
+      "normalized_headline": "AWS Quick adds agent-native documents, spreadsheets and presentations",
+      "entities": [
+        "AWS",
+        "Amazon Quick",
+        "Quick Docs",
+        "Quick Sheets",
+        "Quick Slides",
+        "HP",
+        "Kiro"
+      ],
+      "event_summary": "AWS announced Quick Docs, Quick Sheets and Quick Slides, designed for employees and agents to collaborate in cloud documents with live data connections, tracked edits and source-linked suggestions. Quick Docs is scheduled for customer preview in December; Sheets and Slides are scheduled for January 2027.",
+      "canonical_urls": [
+        "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "aboutamazon.com",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "aboutamazon.com"
+      ],
+      "desk": "developer",
+      "evidence_confidence": "High for announced features and preview timing; availability is staged.",
+      "verification_status": "primary_company_announcement",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-apple-siri-ai-news-publisher-partnerships-2026-11-30",
+      "normalized_subject": "Apple signs news publisher partnerships to provide source linked news content in Siri AI answers",
+      "normalized_headline": "Apple signs news-publisher partnerships for source-linked Siri AI answers",
+      "entities": [
+        "Apple",
+        "Siri AI",
+        "Associated Press",
+        "BBC",
+        "CNN",
+        "The Guardian",
+        "The Washington Post"
+      ],
+      "event_summary": "Apple says AP, BBC, CNN, The Guardian, The Washington Post and other publishers will contribute past and real-time reporting to Siri AI’s broad world-knowledge responses, with links back to publisher platforms. Siri AI remains in beta; the listed languages do not include Hindi, and Apple says it is unavailable in the EU.",
+      "canonical_urls": [
+        "https://images.apple.com/in/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "images.apple.com",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://images.apple.com/in/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "images.apple.com"
+      ],
+      "desk": "creator",
+      "evidence_confidence": "High for publisher list and stated availability; regional rollout remains limited.",
+      "verification_status": "primary_company_announcement",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-grok-build-cursor-rebrand-coding-agents-2026-11-30",
+      "normalized_subject": "SpaceXSI renames Cursor desktop and terminal products Grok Build and adds agent workflow features",
+      "normalized_headline": "Cursor becomes Grok Build as SpaceXSI unifies its coding-agent products",
+      "entities": [
+        "SpaceXSI",
+        "Grok Build",
+        "Cursor",
+        "coding agents",
+        "Agents SDK"
+      ],
+      "event_summary": "SpaceXSI says Cursor’s desktop app is now Grok Build, with a rewritten Agents Window, shared multiplayer Projects, computer use, an Agents SDK and a terminal interface supporting third-party models. The company claims the new Agents Window is three times more responsive; it is in open beta. Teams using @Cursor mentions must switch to @Build from 7 December.",
+      "canonical_urls": [
+        "https://grok.com/news/cursor-is-now-grok-build",
+        "https://forum.cursor.com/t/cursor-is-now-grok-build/179623"
+      ],
+      "original_publication_date": "2026-11-30",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "grok.com",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-11-30",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "forum.cursor.com",
+          "source_class": "corroborating_source",
+          "published_date": "2026-11-30",
+          "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "grok.com",
+        "forum.cursor.com"
+      ],
+      "desk": "developer",
+      "evidence_confidence": "High for rebrand and announced features; performance claim is company-reported.",
+      "verification_status": "primary_product_announcement_and_developer_transition_notice",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-openai-api-nov30-dec1-feature-shutdown-schedule-2026-12-01",
+      "normalized_subject": "OpenAI API deprecation schedule reaches Nov30 prompts evals Agent Builder and Dec1 legacy image model shutdown dates",
+      "normalized_headline": "OpenAI’s API deprecation calendar reaches two cutover dates",
+      "entities": [
+        "OpenAI",
+        "Agent Builder",
+        "Evals API",
+        "/v1/prompts",
+        "gpt-image-1-mini",
+        "gpt-image-1.5",
+        "chatgpt-image-latest"
+      ],
+      "event_summary": "OpenAI’s official deprecations table lists 30 November shutdown dates for reusable prompt objects and /v1/prompts, the Evals API/dashboard and related datasets and graders, and Agent Builder. It lists 1 December shutdown dates for gpt-image-1-mini, gpt-image-1.5 and chatgpt-image-latest, with gpt-image-2.6-sunburst or gpt-image-2.6-flare as replacements. The page is a schedule; developers should verify live endpoint behaviour and migrate rather than assume every account has already been disabled.",
+      "canonical_urls": [
+        "https://developers.openai.com/api/docs/deprecations",
+        "https://developers.openai.com/api/docs/guides/migrate-from-agent-builder"
+      ],
+      "original_publication_date": "2026-12-01",
+      "first_edition_date": "2026-12-01",
+      "first_edition_path": "archive/2026-12-01.html",
+      "edition_paths": [
+        "archive/2026-12-01.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [
+        {
+          "publisher": "developers.openai.com",
+          "source_class": "primary_or_independent_reporting",
+          "published_date": "2026-12-01",
+          "url": "https://developers.openai.com/api/docs/deprecations",
+          "role": "Evidence supporting the reported development"
+        },
+        {
+          "publisher": "developers.openai.com",
+          "source_class": "corroborating_source",
+          "published_date": "2026-12-01",
+          "url": "https://developers.openai.com/api/docs/guides/migrate-from-agent-builder",
+          "role": "Evidence supporting the reported development"
+        }
+      ],
+      "source_domains": [
+        "developers.openai.com"
+      ],
+      "desk": "developer",
+      "evidence_confidence": "High for scheduled shutdown dates and listed replacements; live endpoint behaviour should be verified by each developer.",
+      "verification_status": "primary_official_api_deprecation_schedule",
+      "repeat_status": "new",
+      "status": "verified"
     }
   ],
   "archive_backfill_audit": [
@@ -22228,5 +23272,5 @@
       "note": "Historical 27 and 28 November story and edition records were recovered exactly from their original publication commit diffs. No archive HTML, archive index, homepage, or other repository was modified."
     }
   ],
-  "last_updated_edition": "archive/2026-11-28.html"
+  "last_updated_edition": "archive/2026-12-01.html"
 }
