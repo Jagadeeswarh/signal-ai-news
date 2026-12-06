@@ -3,7 +3,7 @@
   "repository": "Jagadeeswarh/signal-ai-news",
   "branch": "main",
   "created_at": "2026-10-29T08:33:00+05:30",
-  "last_updated_at": "2026-12-01T14:02:00+05:30",
+  "last_updated_at": "2026-12-06T08:09:44+05:30",
   "bootstrap_status": "Historical bootstrap preserved. For 2026-10-30, the current homepage, archive index, all four dated archive HTML files listed in the index, and the prior persistent registry were inspected before selection. Thirteen new event records were appended after the dated issue was written and verified. Semantic duplicate checking is best-effort and does not cover unlisted or inaccessible files.; 2026-10-31 run: inspected homepage, archive index, all five accessible dated archive HTML files and registry; appended nine new event records after issue and archive-index verification.; 2026-10-31 expanded same-day edition: appended three additional source-checked event records after immutable edition-2 and archive-index verification; first same-day issue remains preserved.; 2026-10-31 expanded edition 3: appended two further OpenAI events after issue and archive-index verification; earlier same-day immutable issues retained. 2026-10-31 expanded edition 4: inspected root homepage, archive index, all eight accessible dated HTML files and existing registry before selection; excluded seven repeat candidates; appended seven new event records and one material follow-up after immutable issue and archive-index verification; earlier same-day editions retained.; 2026-11-03 edition: inspected root homepage, archive index, all nine dated archive HTML files and the 95-record registry before selection; targeted 50 distinct domains in discovery; excluded five historical repeats; appended eight new event records and two material follow-ups after immutable issue and archive-index verification; no archive page inaccessible.; corrected same-day edition 2 created at archive/2026-11-03-edition-2.html without overwriting the original dated issue; registry edition paths updated and root homepage will point to edition 2. 2026-11-06 issue: inspected root homepage, archive index and registry before publication; 18 accessible historical issue pages were previously inventoried and checked; 7 repeat candidates excluded; 15 new story records and 6 material follow-ups appended after immutable issue and archive-index verification. Root homepage update follows registry verification.\n2026-11-07: Historical audit completed against 19 dated archive issue files, root homepage, archive index and registry. Added 16 new event records and four material follow-up entries for the 7 November edition; 11 repeat candidates excluded. No archive issue was unavailable.\n2026-11-07 correction: edition 2 published as archive/2026-11-07-edition-2.html. Original archive/2026-11-07.html remains unchanged. Registry records the corrected edition and correction notes; no story records were added or removed.; 2026-11-12: fetched all 28 prior dated issue files linked from the archive index, including two additional 2026-10-28 variants; none unavailable. Published 20 developments (18 new events, 2 material follow-ups), excluded eight historical repeats and one stale unchanged STT GDC India sale-process candidate. The first 12 Nov HTML is preserved; corrected edition 2 changes only the archive-audit count from 26 to 28. Story records appended once; both edition paths retained.\n2026-11-13 expanded edition 2: inspected the root homepage, archive index, registry and all 31 linked dated archive HTML files; one initial fetch of the 31 October original was retried successfully. Compared new candidates against the persistent registry and older issue headings. Four repeat candidates and three out-of-window candidates were excluded. Added five new event records and one AMD material follow-up record; the AMD parent record now links to archive/2026-11-13-edition-2.html. The original 13 November issue remains unchanged. 68 distinct domains targeted (62 core plus six supplemental), 14 directly opened.; 2026-11-16: inspected root homepage, archive index, registry and all 37 dated archive HTML files. Backfilled the missing 2026-11-10 original edition record and linked its 11 new events plus three material follow-ups to the preserved original path; no prior story record was removed. Current edition: six new verified developments, three Main Desk reports, three More Signals, zero separate Community Radar items; four historical repeats excluded. Sixty distinct domains/platforms targeted; 19 opened, 16 materially read.; 2026-11-16 edition 2: created an immutable correction sibling after checking the FT report's Monday dateline and same-day CNA/Economic Times coverage. Pax Silica date corrected from 15 to 16 November; edition 1 preserved, edition 2 appended, no story added or removed. 2026-11-18 edition 2: inspected current root homepage, archive index and 338-story/43-edition registry; 41 dated archive HTML files accessible, with 40 prior files recorded checked and latest 17 November supplements inspected in this run. Screened nine repeat candidates; excluded all unchanged items including Anthropic IPO terms already covered 11 November. Added five unique developments, three Main Desk and two More Signals; no material follow-ups or community radar items. 60-domain target roster; 10 domains opened/read, 10 date-matched. Append-only; no old records removed. 2026-11-18 edition 3: expanded edition after verification of K2-Horizon's arXiv paper and IFM release page; six unique stories, three Main Desk and three More Signals. Anthropic IPO terms retained as repeat because already covered 11 Nov; no material follow-up. 60-domain target roster, 12 domains opened/read and date-matched. 44 accessible archive HTML files checked; no pages omitted. Append-only.\n2026-11-19 edition 3: inspected root homepage, archive index and 359-story/47-edition registry. Enumerated 45 indexed dated archive paths and found one additional accessible but unindexed same-day file, archive/2026-11-19-edition-2.html; backfilled its edition mapping and archive link without creating duplicate story records or changing the file. Published edition 3 with 17 story cards (7 Main Desk, 10 More Signals), 14 unique new developments and three material follow-ups. Added three new story records: ANYmal simulator audit, PAIR smart-home benchmark and GitHub Copilot MAI Code 2 Flash outage. One cross-beat sweep targeted 89 distinct valid domains; 37 URLs opened across 24 domains, 16 direct date-matched sources across 13 domains. Thirty-eight indexed archive pages were not reopened individually. Append-only; no old records removed. Root homepage update follows issue, archive index and registry verification.\n2026-11-20 canonical daily edition: inspected root homepage, archive index, 362-story/49-edition registry and enumerated 47 dated archive files. Reopened eight recent 17–19 November issues; 39 older dated pages not reopened individually and deduplicated via registry. One cross-beat sweep targeted 90 domains (above requested 50–60), with 28 distinct URLs opened across 17 domains and 20 date-matched source pages across 11 domains. Published 16 story entries (8 Main Desk, 8 More Signals): 13 unique new records and three material follow-ups (Anthropic IPO first-day trading, BIS rule effective/TSMC implementation, Gemini 4 Neon Copilot access). Eleven repeat candidates excluded. No archive backfill required; canonical 20 November file created once. Registry append-only; no prior records removed. Root homepage update follows registry verification.; 2026-12-01 canonical daily edition: restored registry was read through its Git blob, 52 archive HTML paths were reopened, 60 domains targeted, 25 opened and inspected, 18 date-matched. Published 14 story cards (8 Main Desk, 6 More Signals), comprising 12 unique new developments and two material follow-ups (lattice cryptanalysis and Nvidia remote-compute/export-control developments). Root homepage and archive index updated; no previous story or issue record removed.",
   "editions": [
     {
@@ -8732,6 +8732,86 @@
         "community_beat_gap_statement": true
       },
       "notes": "Canonical edition published after reading the restored 423-story registry and checking all 52 archive HTML paths linked by the archive index. Two material follow-ups are explicitly linked to prior events. No archive HTML was overwritten; the root homepage and archive index now point to this canonical issue. Netlify deployment was not claimed or independently checked. Editorial completion pass added the recurring capital-flows/portfolio lens, explicit no-material-development statements for beats without a new item, one-line impact notes for More Signals, and synchronized the archive index to the VANTAGE charcoal–burgundy palette. Final audit correction: community beat now explicitly states no material, date-matched development verified; regional section is labelled India & Asia / Global Regional Desk. Domain audit records 24 opened domains and 17 date-matched domains."
+    },
+    {
+      "edition_id": "signal-2026-12-06",
+      "date": "2026-12-06",
+      "path": "archive/2026-12-06.html",
+      "title": "SIGNAL. — AI Daily | Sunday, 6 December 2026",
+      "edition_type": "canonical-daily",
+      "published_at": "2026-12-06T08:09:44+05:30",
+      "research_window_start": "2026-12-04T08:09:44+05:30",
+      "research_window_end": "2026-12-06T08:09:44+05:30",
+      "story_count": 6,
+      "new_story_count": 5,
+      "unique_new_verified_story_count": 5,
+      "main_desk_count": 5,
+      "more_signals_count": 1,
+      "community_radar_count": 0,
+      "follow_up_count": 1,
+      "story_ids": [
+        "event-openai-anthropic-cryptographic-weaknesses-2026-12-05",
+        "event-aisi-zero-energy-gpt6-astra-2026-12-05",
+        "event-alibaba-qwen4-35b-a3b-2026-12-04",
+        "event-aws-agent-workload-identity-preview-2026-12-04",
+        "event-anthropic-pretraining-loss-curve-2026-12-04"
+      ],
+      "main_desk_story_ids": [
+        "event-openai-anthropic-cryptographic-weaknesses-2026-12-05",
+        "event-aisi-zero-energy-gpt6-astra-2026-12-05",
+        "event-alibaba-qwen4-35b-a3b-2026-12-04",
+        "event-aws-agent-workload-identity-preview-2026-12-04",
+        "event-anthropic-pretraining-loss-curve-2026-12-04"
+      ],
+      "more_signals_story_ids": [],
+      "community_story_ids": [],
+      "material_followups": [
+        {
+          "story_id": "event-openai-anthropic-cryptographic-weaknesses-2026-12-05",
+          "follow_up_of": "event-anthropic-lattice-cryptanalysis-post-quantum-followup-2026-11-30",
+          "prior_issue_path": "archive/2026-12-01.html",
+          "material_change": "Joint statement discloses separate longstanding weaknesses, says NIST PQC standards are unaffected, and advances both labs' migration to H1 2027."
+        }
+      ],
+      "repeat_candidates_screened": 4,
+      "repeat_candidates_excluded": 4,
+      "source_domains_targeted": 60,
+      "source_domains_opened_and_inspected": 9,
+      "source_domains_with_date_matched_results": 5,
+      "source_pages_opened": 9,
+      "date_matched_source_pages": 8,
+      "date_matched_source_domains": 5,
+      "source_classes_inspected": [
+        "Primary lab statements",
+        "Official model and cloud documentation",
+        "UK government evaluation",
+        "CVE/advisory records",
+        "Independent discovery digests"
+      ],
+      "archive_integrity": {
+        "root_index_inspected": true,
+        "archive_index_inspected": true,
+        "story_registry_inspected": true,
+        "dated_paths_enumerated": 53,
+        "archive_pages_reopened_this_run": 1,
+        "archive_pages_not_reopened_this_run": 52,
+        "semantic_deduplication_used_registry": true
+      },
+      "manual_html_validation": {
+        "doctype": true,
+        "required_sections": true,
+        "main_desk_story_count": 5,
+        "impact_panels": 5,
+        "more_signals_count": 1,
+        "search_filter": true,
+        "desk_filter": true,
+        "native_speech_controls": true,
+        "share_attachment_with_fallback": true,
+        "print_pdf_styles": true,
+        "third_party_scripts": false,
+        "external_linter_run": false
+      },
+      "notes": "Canonical edition published after bounded primary-source checks and registry semantic deduplication. The Joinly CVE is a patch watch outside the strict window, not a new story. 52 historical archive pages were not individually reopened in this run; prior archive audit recorded them checked."
     }
   ],
   "stories": [
@@ -23205,6 +23285,156 @@
       "desk": "developer",
       "evidence_confidence": "High for scheduled shutdown dates and listed replacements; live endpoint behaviour should be verified by each developer.",
       "verification_status": "primary_official_api_deprecation_schedule",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-openai-anthropic-cryptographic-weaknesses-2026-12-05",
+      "normalized_subject": "follow-up · security",
+      "normalized_headline": "OpenAI and Anthropic disclose cryptographic weaknesses",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "UK AISI",
+        "Alibaba",
+        "AWS"
+      ],
+      "event_summary": "In a joint 5 December statement, both labs say researchers separately found longstanding mathematical weaknesses in some internet cryptography. They say NIST post-quantum standards are unaffected and there is no immediate public threat. Findings were reported to the US government; both labs are accelerating internal migration to the first half of 2027, with critical systems earlier.",
+      "canonical_urls": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      ],
+      "original_publication_date": "2026-12-05",
+      "first_edition_date": "2026-12-06",
+      "first_edition_path": "archive/2026-12-06.html",
+      "edition_paths": [
+        "archive/2026-12-06.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [],
+      "source_domains": [],
+      "desk": "security_reliability",
+      "evidence_confidence": "High for primary-source statements; limitations described in the issue.",
+      "verification_status": "primary_source_verified",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-aisi-zero-energy-gpt6-astra-2026-12-05",
+      "normalized_subject": "security / frontier capability",
+      "normalized_headline": "UK AISI reports GPT-6 Astra models solved its hardened simulated cyber range",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "UK AISI",
+        "Alibaba",
+        "AWS"
+      ],
+      "event_summary": "AISI reports GPT-6.2 Astra solved all 12 completed Zero Energy runs and GPT-6 Astra 11; one Astra run ended early for unrelated infrastructure issues. GPT-5.6 Sol failed its attempts. Cyber safeguards were disabled, internet access was off, and an initial-access misconfiguration gave models more internal access than intended.",
+      "canonical_urls": [
+        "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+      ],
+      "original_publication_date": "2026-12-05",
+      "first_edition_date": "2026-12-06",
+      "first_edition_path": "archive/2026-12-06.html",
+      "edition_paths": [
+        "archive/2026-12-06.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [],
+      "source_domains": [],
+      "desk": "security_safety",
+      "evidence_confidence": "High for primary-source statements; limitations described in the issue.",
+      "verification_status": "primary_source_verified",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-alibaba-qwen4-35b-a3b-2026-12-04",
+      "normalized_subject": "model release / open weights",
+      "normalized_headline": "Alibaba documents Qwen4-35B-A3B with one-million-token context",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "UK AISI",
+        "Alibaba",
+        "AWS"
+      ],
+      "event_summary": "Alibaba Cloud's 4 December documentation describes a sparse MoE model with 35B total parameters and about 3B active per step, text/image/video input and 1M context. Singapore API list pricing: $0.06 per million input tokens, $0.36 per million output and $0.003 per million cached input. No independent benchmark reproduction or measured latency verified.",
+      "canonical_urls": [
+        "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b"
+      ],
+      "original_publication_date": "2026-12-04",
+      "first_edition_date": "2026-12-06",
+      "first_edition_path": "archive/2026-12-06.html",
+      "edition_paths": [
+        "archive/2026-12-06.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [],
+      "source_domains": [],
+      "desk": "models_open_weights",
+      "evidence_confidence": "High for primary-source statements; limitations described in the issue.",
+      "verification_status": "primary_source_verified",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-aws-agent-workload-identity-preview-2026-12-04",
+      "normalized_subject": "agent infrastructure / preview",
+      "normalized_headline": "AWS adds verifiable identity to agents and workloads",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "UK AISI",
+        "Alibaba",
+        "AWS"
+      ],
+      "event_summary": "AWS's 4 December Security Blog details preview IAM identities for supported agents/workloads. AWS STS checks attestation before issuing short-lived JWT or X.509 credentials. Supported environments include EKS, Bedrock AgentCore Runtime and Gateway; identities can be used in IAM policies and CloudTrail.",
+      "canonical_urls": [
+        "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/"
+      ],
+      "original_publication_date": "2026-12-04",
+      "first_edition_date": "2026-12-06",
+      "first_edition_path": "archive/2026-12-06.html",
+      "edition_paths": [
+        "archive/2026-12-06.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [],
+      "source_domains": [],
+      "desk": "developer_agent_security",
+      "evidence_confidence": "High for primary-source statements; limitations described in the issue.",
+      "verification_status": "primary_source_verified",
+      "repeat_status": "new",
+      "status": "verified"
+    },
+    {
+      "story_id": "event-anthropic-pretraining-loss-curve-2026-12-04",
+      "normalized_subject": "research / governance",
+      "normalized_headline": "Anthropic publishes pretraining-loss curves for frontier pacing",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "UK AISI",
+        "Alibaba",
+        "AWS"
+      ],
+      "event_summary": "On 4 December Anthropic shared pretraining-loss trends in response to OpenAI's earlier disclosure. It cautions that labs use different codebases and units, so absolute values cannot be compared. Loss misses reinforcement-learning gains and can be gamed; it is one possible pacing signal, not a complete capability measure.",
+      "canonical_urls": [
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      ],
+      "original_publication_date": "2026-12-04",
+      "first_edition_date": "2026-12-06",
+      "first_edition_path": "archive/2026-12-06.html",
+      "edition_paths": [
+        "archive/2026-12-06.html"
+      ],
+      "follow_up_editions": [],
+      "source_metadata": [],
+      "source_domains": [],
+      "desk": "research_frontier_governance",
+      "evidence_confidence": "High for primary-source statements; limitations described in the issue.",
+      "verification_status": "primary_source_verified",
       "repeat_status": "new",
       "status": "verified"
     }
